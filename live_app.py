@@ -277,4 +277,3 @@ if st.session_state.history:
 
 st.divider()
 st.caption("Vesta Demo")
-```
