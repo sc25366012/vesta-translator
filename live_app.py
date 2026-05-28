@@ -1,4 +1,3 @@
-```python
 import streamlit as st
 from deep_translator import GoogleTranslator
 from gtts import gTTS
